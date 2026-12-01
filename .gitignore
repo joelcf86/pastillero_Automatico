@@ -1,0 +1,44 @@
+# Artefactos de compilación de Arduino
+build/
+*.hex
+*.elf
+*.bin
+*.map
+*.lst
+*.o
+*.a
+*.d
+*.eep
+*.lss
+*.sym
+
+# Arduino IDE
+*.ino.cpp
+*.ino.d
+*.ino.eep
+*.ino.elf
+*.ino.hex
+*.ino.lst
+*.ino.map
+*.ino.sym
+*.ino.with_bootloader.bin
+*.ino.with_bootloader.hex
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

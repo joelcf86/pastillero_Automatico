@@ -4,7 +4,7 @@ Firmware para un pastillero electrónico basado en **Arduino Nano (ATmega328P)**
 
 > Esquemático de referencia realizado en [WokWi](https://wokwi.com/).
 
-![Esquemático en WokWi](<Captura de pantalla 2026-12-01 151917.png>)
+![Esquemático en WokWi](esquematico_wokwi.png)
 
 ---
 
@@ -55,12 +55,12 @@ Firmware para un pastillero electrónico basado en **Arduino Nano (ATmega328P)**
 
 ### Nota sobre el RTC
 
-El esquemático de WokWi usa un **DS1307**. El firmware trae por defecto `RTC_TYPE 1` (DS3231). Ajusta según tu caso:
+El repositorio usa **`RTC_TYPE 1`** (DS3231). El esquemático de WokWi usa un **DS1307**, así que para simular con ese módulo debes cambiarlo a **`0`**:
 
-```cpp
-#define RTC_TYPE 0   // DS1307 (esquemático WokWi)
-#define RTC_TYPE 1   // DS3231 (mayor precisión)
-```
+| Módulo | Valor de `RTC_TYPE` |
+|---|---|
+| DS3231 (valor actual del repo) | `1` |
+| DS1307 (esquemático WokWi) | `0` |
 
 ---
 
@@ -79,8 +79,10 @@ Instala desde el **Administrador de Librerías** de Arduino IDE:
 ```
 pastillero_Automatico/
 ├── pastillero_Automatico.ino
-├── Captura de pantalla 2026-12-01 151917.png
-└── README.md
+├── esquematico_wokwi.png
+├── LICENSE
+├── README.md
+└── .gitignore
 ```
 
 ---
@@ -184,7 +186,7 @@ Cuando se cumple la hora y el día programados:
 
 ## Simulación en WokWi
 
-- El esquemático de referencia está en la imagen de este repositorio.
+- El esquemático de referencia está en [`esquematico_wokwi.png`](esquematico_wokwi.png).
 - Si simulas con el módulo **DS1307**, cambia `RTC_TYPE` a `0`.
 - Si usas **DS3231**, deja `RTC_TYPE` en `1`.
 - El RTC de WokWi puede arrancar con una hora por defecto; usa **Ajustar reloj** para ponerla en hora.
@@ -214,4 +216,4 @@ El uso de flash es alto; si necesitas espacio, puedes cambiar `u8g2_font_helvB18
 
 ## Licencia
 
-Este proyecto se comparte con fines educativos. Puedes añadir una licencia (MIT, GPL, etc.) según tus necesidades.
+Este proyecto está bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
